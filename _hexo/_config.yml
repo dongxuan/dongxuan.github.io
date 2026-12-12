@@ -1,0 +1,27 @@
+title: xuan's blog
+author: xuan
+language: zh-CN
+timezone: Asia/Shanghai
+url: https://dongxuan.github.io
+root: /
+permalink: archives/:title/
+theme: Hacker
+date_format: YYYY-MM-DD
+updated_option: date
+per_page: 10
+default_category: 未分类
+syntax_highlighter: ''
+marked:
+  smartypants: false
+  mangle: false
+  autolink: false
+  breaks: true
+  disableNunjucks: true
+feed:
+  type: atom
+  path: atom.xml
+  limit: 0
+  content: false
+  autodiscovery: false
+sitemap:
+  path: sitemap.xml

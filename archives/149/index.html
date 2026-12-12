@@ -1,23 +1,25 @@
 <!DOCTYPE HTML>
-<html>
+<html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  
+
   <title>cocos2d-x IOS平台上添加admob广告 | xuan&#39;s blog</title>
 
-  
 
-  
+  <meta name="author" content="xuan">
+
+
+
   <meta name="description" content="google了半天都没解决，广告始终不出来~~~在cocoachina 和stackoverflow上发问也没人理，只好自己
 折腾解决。。。">
-  
 
-  
-  
+
+
+
   <meta name="keywords" content="">
-  
 
-  <meta id="viewport" name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, minimal-ui">
+
+  <meta id="viewport" name="viewport" content="width=device-width, initial-scale=1">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
 
@@ -25,14 +27,11 @@
 
   <meta property="og:site_name" content="xuan&#39;s blog"/>
 
-  
-  <meta property="og:image" content="/favicon.ico"/>
-  
-
-  <link href="/favicon.ico" rel="icon">
+  <link rel="icon" type="image/svg+xml" href="/images/icon-heart.svg">
+  <link rel="canonical" href="https://dongxuan.github.io/archives/149/">
   <link rel="alternate" href="/atom.xml" title="xuan&#39;s blog" type="application/atom+xml">
   <link rel="stylesheet" href="/css/style.css" media="screen" type="text/css">
-<meta name="generator" content="Hexo 4.2.1"></head>
+<meta name="generator" content="Hexo 8.1.2"></head>
 
 
 <body>
@@ -48,27 +47,28 @@
   </div>
   <nav class="site-navigation">
     <ul>
-      
+
         <li><a href="/">首页</a></li>
-      
-        <li><a href="/article">文章</a></li>
-      
-        <li><a href="/technical">技术</a></li>
-      
-        <li><a href="/about">关于</a></li>
-      
+
+        <li><a href="/article/">文章</a></li>
+
+        <li><a href="/technical/">技术</a></li>
+
+        <li><a href="/about/">关于</a></li>
+
     </ul>
   </nav>
 </header>
 
+
     <main class="site-main posts-loop">
     <article>
 
-  
-    
+
+
     <h3 class="article-title"><span>cocos2d-x IOS平台上添加admob广告</span></h3>
-    
-  
+
+
 
   <div class="article-top-meta">
     <span class="posted-on">
@@ -81,25 +81,27 @@
   </div>
 
 
-  
+
 
   <div class="article-content">
     <div class="entry">
-      
+
+
         <p>google了半天都没解决，广告始终不出来~~~在cocoachina 和stackoverflow上发问也没人理，只好自己</p>
 <p>折腾解决。。。</p>
-<a id="more"></a>
+<span id="more"></span>
+
 <p>1.首先保持你的IOS设备网络连接OK。</p>
 <p>2.拷贝你的admob app id。</p>
 <p>3.需要拿到你的IOS设备的标示符。由于IOS6和IOS5之前的不一样，需要写一段code测试。</p>
 <p>&nbsp;</p>
-<p>if (NSClassFromString(@”ASIdentifierManager”)) {</p>
-<p>NSLog(@”GoogleAdMobAdsSDK ID for testing: %@” ,</p>
-<p>[[[ASIdentifierManager sharedManager]</p>
-<p>advertisingIdentifier] UUIDString]);</p>
-<p>} else {</p>
-<p>NSLog(@”GoogleAdMobAdsSDK ID for testing: %@” ,</p>
-<p>[[UIDevicecurrentDevice] uniqueIdentifier]);</p>
+<p>if (NSClassFromString(@&quot;ASIdentifierManager&quot;)) {</p>
+<p>NSLog(@&quot;GoogleAdMobAdsSDK ID for testing: %@&quot; ,</p>
+<p>[[[ASIdentifierManager sharedManager]</p>
+<p>advertisingIdentifier] UUIDString]);</p>
+<p>} else {</p>
+<p>NSLog(@&quot;GoogleAdMobAdsSDK ID for testing: %@&quot; ,</p>
+<p>[[UIDevicecurrentDevice] uniqueIdentifier]);</p>
 <p>}</p>
 <p>&nbsp;</p>
 <p>让IPAD或者IOS设备运行这段代码，然后在log中copy设备标示符。</p>
@@ -107,49 +109,49 @@
 <p>4.修改AppController.mm的didFinishLaunchingWithOptions函数如下：</p>
 <p>&nbsp;</p>
 <ul>
-<li>(BOOL)application:(UIApplication <em>)application didFinishLaunchingWithOptions:(NSDictionary </em>)launchOptions {</li>
+<li>(BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {</li>
 </ul>
 <p>&nbsp;</p>
-<p>// Override point for customization after application launch.</p>
+<p>&#x2F;&#x2F; Override point for customization after application launch.</p>
 <p>&nbsp;</p>
-<p>// Add the view controller’s view to the window and display.</p>
-<p>window = [[UIWindowalloc] initWithFrame: [[UIScreenmainScreen] bounds]];</p>
-<p>EAGLView *__glView = [EAGLView viewWithFrame: [window bounds]</p>
-<p>pixelFormat: kEAGLColorFormatRGBA8</p>
-<p>depthFormat: GL_DEPTH_COMPONENT16</p>
-<p>preserveBackbuffer: NO</p>
-<p>sharegroup: nil</p>
-<p>multiSampling: NO</p>
-<p>numberOfSamples: 0 ];</p>
+<p>&#x2F;&#x2F; Add the view controller&#39;s view to the window and display.</p>
+<p>window &#x3D; [[UIWindowalloc] initWithFrame: [[UIScreenmainScreen] bounds]];</p>
+<p>EAGLView *__glView &#x3D; [EAGLView viewWithFrame: [window bounds]</p>
+<p>pixelFormat: kEAGLColorFormatRGBA8</p>
+<p>depthFormat: GL_DEPTH_COMPONENT16</p>
+<p>preserveBackbuffer: NO</p>
+<p>sharegroup: nil</p>
+<p>multiSampling: NO</p>
+<p>numberOfSamples: 0 ];</p>
 <p>&nbsp;</p>
-<p>// Use RootViewController manage EAGLView</p>
-<p>viewController = [[RootViewControlleralloc] initWithNibName:nilbundle:nil];</p>
-<p>viewController.wantsFullScreenLayout = YES;</p>
-<p>viewController.view = __glView;</p>
-<p>bannerView_ = [[GADBannerViewalloc] initWithAdSize:kGADAdSizeBanner];</p>
-<p>bannerView_.rootViewController = viewController;</p>
-<p>bannerView_.adUnitID = @”YOU APP ID”;</p>
-<p>GADRequest *request = [GADRequest request];</p>
-<p>request.testing = YES;</p>
-<p>request.testDevices = [NSArray arrayWithObjects:</p>
+<p>&#x2F;&#x2F; Use RootViewController manage EAGLView</p>
+<p>viewController &#x3D; [[RootViewControlleralloc] initWithNibName:nilbundle:nil];</p>
+<p>viewController.wantsFullScreenLayout &#x3D; YES;</p>
+<p>viewController.view &#x3D; __glView;</p>
+<p>bannerView_ &#x3D; [[GADBannerViewalloc] initWithAdSize:kGADAdSizeBanner];</p>
+<p>bannerView_.rootViewController &#x3D; viewController;</p>
+<p>bannerView_.adUnitID &#x3D; @&quot;YOU APP ID&quot;;</p>
+<p>GADRequest *request &#x3D; [GADRequest request];</p>
+<p>request.testing &#x3D; YES;</p>
+<p>request.testDevices &#x3D; [NSArray arrayWithObjects:</p>
 <p>GAD_SIMULATOR_ID,</p>
-<p>@”YOU IPAD IDF”,</p>
+<p>@&quot;YOU IPAD IDF&quot;,</p>
 <p>nil];</p>
 <p>&nbsp;</p>
-<p>// Set RootViewController to window</p>
-<p>[windowaddSubview: viewController.view];</p>
-<p>[viewController.viewaddSubview: bannerView_];</p>
+<p>&#x2F;&#x2F; Set RootViewController to window</p>
+<p>[windowaddSubview: viewController.view];</p>
+<p>[viewController.viewaddSubview: bannerView_];</p>
 <p>[viewController.viewbringSubviewToFront:bannerView_];</p>
 <p>[windowmakeKeyAndVisible];</p>
-<p>[[UIApplicationsharedApplication] setStatusBarHidden: YES];</p>
-<p>[bannerView_ loadRequest: request];</p>
+<p>[[UIApplicationsharedApplication] setStatusBarHidden: YES];</p>
+<p>[bannerView_ loadRequest: request];</p>
 <p>cocos2d::CCApplication::sharedApplication()-&gt;run();</p>
 <p>returnYES;</p>
 <p>}</p>
 <p>&nbsp;</p>
-<p>5. 哈哈哈，广告出来了~~ 终于出了了。。。 让我好多天都没睡好的死广告呀。。。</p>
+<p>5. 哈哈哈，广告出来了~~ 终于出了了。。。 让我好多天都没睡好的死广告呀。。。</p>
 
-      
+
     </div>
 
   </div>
@@ -157,47 +159,21 @@
   <div class="article-footer">
     <div class="article-meta pull-left">
 
-    
-      
+
+
 
     <span class="post-categories">
       <i class="icon-categories"></i>
         <a href="/categories/Android-and-IOS/">Android and IOS</a>
     </span>
-    
 
-    
+
+
 
     </div>
 
-    
   </div>
 </article>
-
-  
-	<div id="comment">
-	
-	
-	<!-- 多说评论框 start -->
-	 <div class="ds-thread" data-thread-key="/archives/149/" data-title="cocos2d-x IOS平台上添加admob广告" data-url="https://dongxuan.github.io/blog/archives/149/"></div>
-	<!-- 多说评论框 end -->
-	<!-- 多说公共JS代码 start (一个网页只需插入一次) -->
-	<script type="text/javascript">
-	var duoshuoQuery = {short_name:"novcat"};
-	  (function() {
-	    var ds = document.createElement('script');
-	    ds.type = 'text/javascript';ds.async = true;
-	    ds.src = (document.location.protocol == 'https:' ? 'https:' : 'http:') + '//static.duoshuo.com/embed.js';
-	    ds.charset = 'UTF-8';
-	    (document.getElementsByTagName('head')[0] 
-	     || document.getElementsByTagName('body')[0]).appendChild(ds);
-	  })();
-	  </script>
-	<!-- 多说公共JS代码 end -->
-	
-	</div>
-
-
 
 
     </main>
@@ -206,23 +182,11 @@
   <p class="site-info">
     Proudly powered by <a href="https://hexo.io/" target="_blank">Hexo</a> and
     Theme by <a href="https://github.com/CodeDaraW/Hacker" target="_blank">Hacker</a>
-    </br>
-    
-    &copy; 2020 xuan&#39;s blog
-    
+    <br>
+    <a href="/archives/">归档</a> · <a href="/atom.xml">订阅</a> · &copy; xuan&#39;s blog
   </p>
 </footer>
-    
-<script>
-    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-                (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-            m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-    })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
 
-    ga('create', 'UA-83658798-1', 'auto');
-    ga('send', 'pageview');
-
-</script>
 
   </div>
 </div>

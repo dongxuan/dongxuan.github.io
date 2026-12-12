@@ -1,22 +1,24 @@
 <!DOCTYPE HTML>
-<html>
+<html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  
+
   <title>关于集成友盟推送编译java 返回错误码2的问题 | xuan&#39;s blog</title>
 
-  
 
-  
+  <meta name="author" content="xuan">
+
+
+
   <meta name="description" content="以前集成过友盟推送，以为几分钟就搞定，今天折腾了一下，没想到Android studio中报错如下：">
-  
 
-  
-  
+
+
+
   <meta name="keywords" content="">
-  
 
-  <meta id="viewport" name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, minimal-ui">
+
+  <meta id="viewport" name="viewport" content="width=device-width, initial-scale=1">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
 
@@ -24,14 +26,11 @@
 
   <meta property="og:site_name" content="xuan&#39;s blog"/>
 
-  
-  <meta property="og:image" content="/favicon.ico"/>
-  
-
-  <link href="/favicon.ico" rel="icon">
+  <link rel="icon" type="image/svg+xml" href="/images/icon-heart.svg">
+  <link rel="canonical" href="https://dongxuan.github.io/archives/425/">
   <link rel="alternate" href="/atom.xml" title="xuan&#39;s blog" type="application/atom+xml">
   <link rel="stylesheet" href="/css/style.css" media="screen" type="text/css">
-<meta name="generator" content="Hexo 4.2.1"></head>
+<meta name="generator" content="Hexo 8.1.2"></head>
 
 
 <body>
@@ -47,27 +46,28 @@
   </div>
   <nav class="site-navigation">
     <ul>
-      
+
         <li><a href="/">首页</a></li>
-      
-        <li><a href="/article">文章</a></li>
-      
-        <li><a href="/technical">技术</a></li>
-      
-        <li><a href="/about">关于</a></li>
-      
+
+        <li><a href="/article/">文章</a></li>
+
+        <li><a href="/technical/">技术</a></li>
+
+        <li><a href="/about/">关于</a></li>
+
     </ul>
   </nav>
 </header>
 
+
     <main class="site-main posts-loop">
     <article>
 
-  
-    
+
+
     <h3 class="article-title"><span>关于集成友盟推送编译java 返回错误码2的问题</span></h3>
-    
-  
+
+
 
   <div class="article-top-meta">
     <span class="posted-on">
@@ -80,23 +80,24 @@
   </div>
 
 
-  
+
 
   <div class="article-content">
     <div class="entry">
-      
-        <p>以前集成过友盟推送，以为几分钟就搞定，今天折腾了一下，没想到Android studio中报错如下：<a id="more"></a></p>
-<p>Error:Execution failed for task ‘:app:dexDebug’ .com.android.ide.common.process.ProcessException:<br>org.gradle.process.internal.ExecException:<br>Process ‘command ‘C:\Program Files\Java\jdk1.7.0_25\bin\java.exe’’ finished with non-zero exit value 2</p>
+
+
+        <p>以前集成过友盟推送，以为几分钟就搞定，今天折腾了一下，没想到Android studio中报错如下：<span id="more"></span></p>
+<p>Error:Execution failed for task &#39;:app:dexDebug&#39; .com.android.ide.common.process.ProcessException:<br>org.gradle.process.internal.ExecException:<br>Process &#39;command &#39;C:\Program Files\Java\jdk1.7.0_25\bin\java.exe&#39;&#39; finished with non-zero exit value 2</p>
 <p>真是奇怪，完全没有头绪，去so上查了查，有2种说法，第一种是dex超过65K的问题，吓得我赶紧删了一些没用的lib，然后加了个build.gradle的defaultConfig中添加了multiDexEnabled true</p>
 <p>依然编译不过，但报的是另一个奇怪的错误，什么umeng message a.class 的一个文件重复了。回想起引起java编译返回2的第二种说法是引用了重复的包，查了一下，似乎没有。</p>
 <p>百思不得其解的时候，瞅了眼 External Libraies中有一个奇怪的message-1.41,什么鬼。<br>原来原来，我在项目里也集成了友盟的反馈，按照官方文档，没下载推送的jar包，而是在build.gradle<br>中添加了如下依赖：</p>
-<p>compile ‘com.umeng:fb:5.3.0’</p>
+<p>compile &#39;com.umeng:fb:5.3.0&#39;</p>
 <p>按理说吧，都什么年代了，包管理自然要这样，下jar包copy到工程里太落后。没想到，友盟反馈是和推送相关的，直接下载了推送，于是和我添加的冲突了！</p>
 <p>先删掉了自己加的推送jar，结果编译能过，收不到推送，说是找不到so文件之类的。</p>
-<p>于是只能愤怒的删掉compile ‘com.umeng:fb:5.3.0’ 然后从官方处下载友盟反馈的jar包集成到项目里，推送和反馈就OK了。</p>
+<p>于是只能愤怒的删掉compile &#39;com.umeng:fb:5.3.0&#39; 然后从官方处下载友盟反馈的jar包集成到项目里，推送和反馈就OK了。</p>
 <p>友盟你坑我，按照你官方文档都冲突。。。</p>
 
-      
+
     </div>
 
   </div>
@@ -104,47 +105,21 @@
   <div class="article-footer">
     <div class="article-meta pull-left">
 
-    
-      
+
+
 
     <span class="post-categories">
       <i class="icon-categories"></i>
         <a href="/categories/Android-and-IOS/">Android and IOS</a>
     </span>
-    
 
-    
+
+
 
     </div>
 
-    
   </div>
 </article>
-
-  
-	<div id="comment">
-	
-	
-	<!-- 多说评论框 start -->
-	 <div class="ds-thread" data-thread-key="/archives/425/" data-title="关于集成友盟推送编译java 返回错误码2的问题" data-url="https://dongxuan.github.io/blog/archives/425/"></div>
-	<!-- 多说评论框 end -->
-	<!-- 多说公共JS代码 start (一个网页只需插入一次) -->
-	<script type="text/javascript">
-	var duoshuoQuery = {short_name:"novcat"};
-	  (function() {
-	    var ds = document.createElement('script');
-	    ds.type = 'text/javascript';ds.async = true;
-	    ds.src = (document.location.protocol == 'https:' ? 'https:' : 'http:') + '//static.duoshuo.com/embed.js';
-	    ds.charset = 'UTF-8';
-	    (document.getElementsByTagName('head')[0] 
-	     || document.getElementsByTagName('body')[0]).appendChild(ds);
-	  })();
-	  </script>
-	<!-- 多说公共JS代码 end -->
-	
-	</div>
-
-
 
 
     </main>
@@ -153,23 +128,11 @@
   <p class="site-info">
     Proudly powered by <a href="https://hexo.io/" target="_blank">Hexo</a> and
     Theme by <a href="https://github.com/CodeDaraW/Hacker" target="_blank">Hacker</a>
-    </br>
-    
-    &copy; 2020 xuan&#39;s blog
-    
+    <br>
+    <a href="/archives/">归档</a> · <a href="/atom.xml">订阅</a> · &copy; xuan&#39;s blog
   </p>
 </footer>
-    
-<script>
-    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-                (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-            m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-    })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
 
-    ga('create', 'UA-83658798-1', 'auto');
-    ga('send', 'pageview');
-
-</script>
 
   </div>
 </div>

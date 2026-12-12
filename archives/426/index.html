@@ -1,23 +1,25 @@
 <!DOCTYPE HTML>
-<html>
+<html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  
+
   <title>babun使用docker时的一个问题 | xuan&#39;s blog</title>
 
-  
 
-  
+  <meta name="author" content="xuan">
+
+
+
   <meta name="description" content="babun 是一个window下的命令行工具集，个人感觉用起来是最舒服的，配好oh-my-zsh非常好用。
 最近一直在学习一些docker相关的东西，当在babun中使用命令">
-  
 
-  
-  
+
+
+
   <meta name="keywords" content="">
-  
 
-  <meta id="viewport" name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, minimal-ui">
+
+  <meta id="viewport" name="viewport" content="width=device-width, initial-scale=1">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
 
@@ -25,14 +27,11 @@
 
   <meta property="og:site_name" content="xuan&#39;s blog"/>
 
-  
-  <meta property="og:image" content="/favicon.ico"/>
-  
-
-  <link href="/favicon.ico" rel="icon">
+  <link rel="icon" type="image/svg+xml" href="/images/icon-heart.svg">
+  <link rel="canonical" href="https://dongxuan.github.io/archives/426/">
   <link rel="alternate" href="/atom.xml" title="xuan&#39;s blog" type="application/atom+xml">
   <link rel="stylesheet" href="/css/style.css" media="screen" type="text/css">
-<meta name="generator" content="Hexo 4.2.1"></head>
+<meta name="generator" content="Hexo 8.1.2"></head>
 
 
 <body>
@@ -48,27 +47,28 @@
   </div>
   <nav class="site-navigation">
     <ul>
-      
+
         <li><a href="/">首页</a></li>
-      
-        <li><a href="/article">文章</a></li>
-      
-        <li><a href="/technical">技术</a></li>
-      
-        <li><a href="/about">关于</a></li>
-      
+
+        <li><a href="/article/">文章</a></li>
+
+        <li><a href="/technical/">技术</a></li>
+
+        <li><a href="/about/">关于</a></li>
+
     </ul>
   </nav>
 </header>
 
+
     <main class="site-main posts-loop">
     <article>
 
-  
-    
+
+
     <h3 class="article-title"><span>babun使用docker时的一个问题</span></h3>
-    
-  
+
+
 
   <div class="article-top-meta">
     <span class="posted-on">
@@ -81,28 +81,29 @@
   </div>
 
 
-  
+
 
   <div class="article-content">
     <div class="entry">
-      
+
+
         <p>babun 是一个window下的命令行工具集，个人感觉用起来是最舒服的，配好oh-my-zsh非常好用。</p>
-<p>最近一直在学习一些docker相关的东西，当在babun中使用命令<a id="more"></a></p>
+<p>最近一直在学习一些docker相关的东西，当在babun中使用命令<span id="more"></span></p>
 <p><strong><span style="color: #0000ff;">docker exec -ti web bash</span></strong></p>
 <p>试图进入容器的时候，返回以下错误：</p>
-<p><strong><span style="color: #ff0000;">the input device is not a TTY.  If you are using mintty, try prefixing the command with ‘winpty’</span></strong></p>
+<p><strong><span style="color: #ff0000;">the input device is not a TTY.  If you are using mintty, try prefixing the command with &#39;winpty&#39;</span></strong></p>
 <p>mintty看来不行了，需要使用winpty，一个简单解决方案，使用babun-docker就可以了，命令如下：</p>
-<p><strong><span style="color: #0000ff;">rm -rf ~/.winpty ~/.babun-docker</span></strong></p>
-<p><strong><span style="color: #0000ff;">curl -s <a href="https://raw.githubusercontent.com/tiangolo/babun-docker/master/setup.sh" target="_blank" rel="external">https://raw.githubusercontent.com/tiangolo/babun-docker/master/setup.sh</a> | source /dev/stdin</span></strong></p>
+<p><strong><span style="color: #0000ff;">rm -rf ~&#x2F;.winpty ~&#x2F;.babun-docker</span></strong></p>
+<p><strong><span style="color: #0000ff;">curl -s <a target="_blank" rel="noopener" href="https://raw.githubusercontent.com/tiangolo/babun-docker/master/setup.sh">https://raw.githubusercontent.com/tiangolo/babun-docker/master/setup.sh</a> | source &#x2F;dev&#x2F;stdin</span></strong></p>
 <p><strong><span style="color: #0000ff;">babun-docker-update</span></strong></p>
 <p>再次使用进入容器：</p>
 <p><strong><span style="color: #0000ff;">docker exec -ti web bash</span></strong></p>
-<p><strong><span style="color: #0000ff;">the input device is not a TTY. If you are using mintty, try prefixing the command with ‘winpty’</span></strong><br><strong><span style="color: #0000ff;">– babun-docker: Using winpty</span></strong></p>
+<p><strong><span style="color: #0000ff;">the input device is not a TTY. If you are using mintty, try prefixing the command with &#39;winpty&#39;</span></strong><br><strong><span style="color: #0000ff;">-- babun-docker: Using winpty</span></strong></p>
 <p>好的，已经自动切换成winpty进入容器了（开心），可以使用babun了。</p>
 <p>PS： 需要注意的事，执行上面脚本的时候，会从github-cloud.s3.amazonaws.com下载winpty的压缩包，需要翻墙才可以。由于我使用的是shadowsock，所以只需要更改下.babunrc中代理即可：</p>
-<p><strong><span style="color: #0000ff;">export http_proxy=<a href="http://127.0.0.1:1080" target="_blank" rel="external">http://127.0.0.1:1080</a></span></strong></p>
+<p><strong><span style="color: #0000ff;">export http_proxy&#x3D;<code>http://127.0.0.1:1080</code></span></strong></p>
 
-      
+
     </div>
 
   </div>
@@ -110,47 +111,21 @@
   <div class="article-footer">
     <div class="article-meta pull-left">
 
-    
-      
+
+
 
     <span class="post-categories">
       <i class="icon-categories"></i>
         <a href="/categories/Linux-and-Windows/">Linux and Windows</a>
     </span>
-    
 
-    
+
+
 
     </div>
 
-    
   </div>
 </article>
-
-  
-	<div id="comment">
-	
-	
-	<!-- 多说评论框 start -->
-	 <div class="ds-thread" data-thread-key="/archives/426/" data-title="babun使用docker时的一个问题" data-url="https://dongxuan.github.io/blog/archives/426/"></div>
-	<!-- 多说评论框 end -->
-	<!-- 多说公共JS代码 start (一个网页只需插入一次) -->
-	<script type="text/javascript">
-	var duoshuoQuery = {short_name:"novcat"};
-	  (function() {
-	    var ds = document.createElement('script');
-	    ds.type = 'text/javascript';ds.async = true;
-	    ds.src = (document.location.protocol == 'https:' ? 'https:' : 'http:') + '//static.duoshuo.com/embed.js';
-	    ds.charset = 'UTF-8';
-	    (document.getElementsByTagName('head')[0] 
-	     || document.getElementsByTagName('body')[0]).appendChild(ds);
-	  })();
-	  </script>
-	<!-- 多说公共JS代码 end -->
-	
-	</div>
-
-
 
 
     </main>
@@ -159,23 +134,11 @@
   <p class="site-info">
     Proudly powered by <a href="https://hexo.io/" target="_blank">Hexo</a> and
     Theme by <a href="https://github.com/CodeDaraW/Hacker" target="_blank">Hacker</a>
-    </br>
-    
-    &copy; 2020 xuan&#39;s blog
-    
+    <br>
+    <a href="/archives/">归档</a> · <a href="/atom.xml">订阅</a> · &copy; xuan&#39;s blog
   </p>
 </footer>
-    
-<script>
-    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-                (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-            m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-    })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
 
-    ga('create', 'UA-83658798-1', 'auto');
-    ga('send', 'pageview');
-
-</script>
 
   </div>
 </div>

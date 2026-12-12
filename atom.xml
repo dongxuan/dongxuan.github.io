@@ -1,0 +1,589 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <author>
+    <name>xuan</name>
+  </author>
+  <generator uri="https://hexo.io/">Hexo</generator>
+  <id>https://dongxuan.github.io/</id>
+  <link href="https://dongxuan.github.io/" rel="alternate"/>
+  <link href="https://dongxuan.github.io/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, xuan</rights>
+  <title>xuan's blog</title>
+  <updated>2016-08-31T08:03:10.000Z</updated>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Linux and Windows" scheme="https://dongxuan.github.io/categories/Linux-and-Windows/"/>
+    <id>https://dongxuan.github.io/archives/426/</id>
+    <link href="https://dongxuan.github.io/archives/426/"/>
+    <published>2016-08-31T08:03:10.000Z</published>
+    <summary>
+      <![CDATA[<p>babun 是一个window下的命令行工具集，个人感觉用起来是最舒服的，配好oh-my-zsh非常好用。</p>
+<p>最近一直在学习一些docker相关的东西，当在babun中使用命令]]>
+    </summary>
+    <title>babun使用docker时的一个问题</title>
+    <updated>2016-08-31T08:03:10.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="未分类" scheme="https://dongxuan.github.io/categories/%E6%9C%AA%E5%88%86%E7%B1%BB/"/>
+    <id>https://dongxuan.github.io/archives/393/</id>
+    <link href="https://dongxuan.github.io/archives/393/"/>
+    <published>2016-05-22T09:25:58.000Z</published>
+    <summary>
+      <![CDATA[<p><span class="md-line md-focus"><span class="md-expand">     2012年买的rmbp早已经过保，电池已经到了一拔充电器十几分钟就完的地步，不过这个还能忍。但是近日，风扇似乎出了问题，巨大的噪音让我头痛不止，阅读了一些所谓的让mac静音的文章，几乎没什么用，想必是风扇到了该换的时候了。</span></span>]]>
+    </summary>
+    <title>给MacBook Pro Retain 更换风扇以及电池</title>
+    <updated>2016-05-22T09:25:58.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="未分类" scheme="https://dongxuan.github.io/categories/%E6%9C%AA%E5%88%86%E7%B1%BB/"/>
+    <id>https://dongxuan.github.io/archives/331/</id>
+    <link href="https://dongxuan.github.io/archives/331/"/>
+    <published>2015-12-31T09:26:23.000Z</published>
+    <summary>
+      <![CDATA[<p>2015年马上就要过去了，2013年的目标还有几个没有实现。总结又有什么意义。<br>28岁如果是青年巅峰，那么就意味着明年开始我将变成中年人了。<br>已经不是少年，却满是中二的毛病。情商在今年直线下降，智商也略有波动。记忆力已经糟糕到没法说了。]]>
+    </summary>
+    <title>2015年末总结</title>
+    <updated>2015-12-31T09:26:23.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Private" scheme="https://dongxuan.github.io/categories/Private/"/>
+    <id>https://dongxuan.github.io/archives/327/</id>
+    <link href="https://dongxuan.github.io/archives/327/"/>
+    <published>2015-09-21T15:16:47.000Z</published>
+    <summary>
+      <![CDATA[<div>     10多岁的怀尔斯无意中在图书馆中翻到了一本数学之谜的书，那本书中讲到了很多难题，怀尔斯被吸引住，他痴迷的阅读着，发现一个看似很简单的问题，但他绞尽脑汁也想不出来，他翻遍了书页，却也找不到答案。]]>
+    </summary>
+    <title>《费马大定理：一个困惑了世间智者358年的谜》读后感</title>
+    <updated>2015-09-21T15:16:47.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Android and IOS" scheme="https://dongxuan.github.io/categories/Android-and-IOS/"/>
+    <id>https://dongxuan.github.io/archives/425/</id>
+    <link href="https://dongxuan.github.io/archives/425/"/>
+    <published>2015-07-14T15:10:00.000Z</published>
+    <summary>
+      <![CDATA[<p>以前集成过友盟推送，以为几分钟就搞定，今天折腾了一下，没想到Android studio中报错如下：]]>
+    </summary>
+    <title>关于集成友盟推送编译java 返回错误码2的问题</title>
+    <updated>2015-07-14T15:10:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="凉宫春日的微笑[全卷完]" scheme="https://dongxuan.github.io/categories/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91-%E5%85%A8%E5%8D%B7%E5%AE%8C/"/>
+    <id>https://dongxuan.github.io/archives/301/</id>
+    <link href="https://dongxuan.github.io/archives/301/"/>
+    <published>2015-02-07T02:47:06.000Z</published>
+    <summary>
+      <![CDATA[<p>中二时期曾经写过一个同人小说，最近看起来简直羞耻不忍直视，但这也是青春呀，整理的时候想留个纪念，于是准备打印成书留在书架上（然后用布遮住）。]]>
+    </summary>
+    <title>打印了一下自己的写得同人小说</title>
+    <updated>2015-02-07T02:47:06.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Private" scheme="https://dongxuan.github.io/categories/Private/"/>
+    <id>https://dongxuan.github.io/archives/280/</id>
+    <link href="https://dongxuan.github.io/archives/280/"/>
+    <published>2014-12-26T14:47:22.000Z</published>
+    <summary>
+      <![CDATA[<p>时间过的飞快，转眼之间，我又失业了。</p>
+<p>翻这team的照片，一阵伤感，希望大家以后都好吧。]]>
+    </summary>
+    <title>忽然失眠的晚上</title>
+    <updated>2014-12-26T14:47:22.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Android and IOS" scheme="https://dongxuan.github.io/categories/Android-and-IOS/"/>
+    <id>https://dongxuan.github.io/archives/424/</id>
+    <link href="https://dongxuan.github.io/archives/424/"/>
+    <published>2013-08-22T00:14:46.000Z</published>
+    <summary>
+      <![CDATA[<p>因为一直没有满意的cnbeta阅读器，最后只能自己写了一个，当时发布在 Google Play 和应用汇（原下载链接已失效）。]]>
+    </summary>
+    <title>pure cnbeta阅读器</title>
+    <updated>2013-08-22T00:14:46.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Programing Language" scheme="https://dongxuan.github.io/categories/Programing-Language/"/>
+    <category term="markdown" scheme="https://dongxuan.github.io/tags/markdown/"/>
+    <id>https://dongxuan.github.io/archives/423/</id>
+    <link href="https://dongxuan.github.io/archives/423/"/>
+    <published>2013-07-16T05:48:39.000Z</published>
+    <summary>
+      <![CDATA[<h2 id="Scheme-学习笔记-v0-1"><a href="#Scheme-学习笔记-v0-1" class="headerlink" title="Scheme 学习笔记 v0.1 "></a>Scheme 学习笔记 v0.1]]>
+    </summary>
+    <title>Scheme language</title>
+    <updated>2013-07-16T05:48:39.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Private" scheme="https://dongxuan.github.io/categories/Private/"/>
+    <id>https://dongxuan.github.io/archives/222/</id>
+    <link href="https://dongxuan.github.io/archives/222/"/>
+    <published>2013-06-26T12:59:13.000Z</published>
+    <summary>
+      <![CDATA[<p>昨天国家会议中心庆祝aqua的launch.阳光普照每人发了一个asha501，还是迷彩版呀! 回家上图]]>
+    </summary>
+    <title>Asha 501 迷彩版</title>
+    <updated>2013-06-26T12:59:13.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Private" scheme="https://dongxuan.github.io/categories/Private/"/>
+    <id>https://dongxuan.github.io/archives/190/</id>
+    <link href="https://dongxuan.github.io/archives/190/"/>
+    <published>2013-06-02T12:50:48.000Z</published>
+    <summary>
+      <![CDATA[<p>快过生日了，LP送了一台kindle paper white，日版，从淘宝上淘来的，现货730，还是比较贵的。刚拿到手的确很兴奋，首先被其电子墨水的屏幕震撼了。所谓的“震撼”分为两部分]]>
+    </summary>
+    <title>kindle paperwhite 修砖记</title>
+    <updated>2013-06-02T12:50:48.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Programing Language" scheme="https://dongxuan.github.io/categories/Programing-Language/"/>
+    <id>https://dongxuan.github.io/archives/147/</id>
+    <link href="https://dongxuan.github.io/archives/147/"/>
+    <published>2013-03-07T13:54:55.000Z</published>
+    <summary>
+      <![CDATA[<p><strong>数组和指针，是同样的东西吗？</strong></p>
+<p>&nbsp;</p>
+<p>数组和指针都属于数据类型，分别是这么定义的：</p>
+<p>int  array[3];</p>
+<p>int * point;</p>
+<p>&nbsp;</p>
+<p>array 代表一段连续的内存，里面有3个元素，每个元素是int型的</p>
+<p>point是一个指针，在32位平台上，大小为4字节，里面存储着一个内存地址。</p>]]>
+    </summary>
+    <title>C 语言中的一维数组与指针</title>
+    <updated>2013-03-07T13:54:55.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Android and IOS" scheme="https://dongxuan.github.io/categories/Android-and-IOS/"/>
+    <id>https://dongxuan.github.io/archives/149/</id>
+    <link href="https://dongxuan.github.io/archives/149/"/>
+    <published>2013-03-07T12:56:23.000Z</published>
+    <summary>
+      <![CDATA[<p>google了半天都没解决，广告始终不出来~~~在cocoachina 和stackoverflow上发问也没人理，只好自己</p>
+<p>折腾解决。。。</p>]]>
+    </summary>
+    <title>cocos2d-x IOS平台上添加admob广告</title>
+    <updated>2013-03-07T12:56:23.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Novel" scheme="https://dongxuan.github.io/categories/Novel/"/>
+    <id>https://dongxuan.github.io/archives/143/</id>
+    <link href="https://dongxuan.github.io/archives/143/"/>
+    <published>2013-03-07T12:51:38.000Z</published>
+    <summary>
+      <![CDATA[<p>爱花：<br>请原谅这个有些唐突的称呼，到底是要以高岭还是以爱花称呼，在下笔之前，我想了很久，最终还是以这个略显亲昵的称呼来掩饰我们之间的生疏。也不知道这封信是否还能邮寄到你的手里，离开永久市已经好多年了，不知道你们是否搬家或者你已经同我一样，在外地漂泊。圣诞节已经过去了，天气冷的糟糕，自从工作以来，很少用笔写字了，书信多少有些错别字和潦草，希望你见谅。</p>]]>
+    </summary>
+    <title>木兰花 - 两个世界</title>
+    <updated>2013-03-07T12:51:38.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Novel" scheme="https://dongxuan.github.io/categories/Novel/"/>
+    <id>https://dongxuan.github.io/archives/116/</id>
+    <link href="https://dongxuan.github.io/archives/116/"/>
+    <published>2013-02-16T07:34:48.000Z</published>
+    <summary>
+      <![CDATA[<p>江城子 致友<br>风雪昨夜君走后，点浊泪，挽情愫。曾为旧雨，手足情如故。我不妒君为君妒，枫林叶，杜鹃猝。<br>屋檐珠落无寻处，风随雨，雨寻路。破席滥褥，独倦斜阳暮。默倚雕栏作新赋，断肠痛，向谁诉？</p>]]>
+    </summary>
+    <title>江城子-致友</title>
+    <updated>2013-02-16T07:34:48.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Novel" scheme="https://dongxuan.github.io/categories/Novel/"/>
+    <id>https://dongxuan.github.io/archives/113/</id>
+    <link href="https://dongxuan.github.io/archives/113/"/>
+    <published>2013-02-16T07:32:55.000Z</published>
+    <summary>
+      <![CDATA[<p>其实我蛮讨厌猫的。<br>从什么时候开始讨厌猫，也不太清楚。<br>哦，对了，也许是那时起吧。</p>
+<p>我其实并不是一个心灵纤弱的人。<br>一天和朋友在马路边散步，<br>看见一只很小很小的猫躺在树下睡觉。<br>纯白色的，缩成一团。<br>和朋友相视一笑，也没在意，就慢慢走过去了，<br>没想到，那只猫却像是被我们脚步声吓醒了一般，<br>跳起来，拼命逃窜。]]>
+    </summary>
+    <title>如梦令-初夏</title>
+    <updated>2013-02-16T07:32:55.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Novel" scheme="https://dongxuan.github.io/categories/Novel/"/>
+    <id>https://dongxuan.github.io/archives/109/</id>
+    <link href="https://dongxuan.github.io/archives/109/"/>
+    <published>2013-02-16T07:29:18.000Z</published>
+    <summary>
+      <![CDATA[<p>[双调新水令] ：我见得这绿野苍苍，我见得这马蹄得露水凝霜。我见得这蜀汉男儿英雄样，我见得这百官众将搠缨枪！我见得这火烧连宫八百丈，我见得这青山易老易成伤！</p>
+<p>唉，问一句是该流泪还是该还乡。</p>
+<p>[驻马听]：风萧萧的卷泥浆，雨咚咚的寻路忙，白帝宫柳夜生凉，透过那青垣墙，几曾轻咳嗽，无人为我轻盖锦罗帐，和泪饮着苦水药汤。</p>
+<p>[首调]尔等皆是我忠巨良将，君臣情胜他吕尚文王。开国的是张良萧丞相，行军的是李广楚霸王。原本拟，将汉室图强，谁想我是个愚皮蠢囊。可怜尔等锦心，却无力问鼎汉室宫堂。]]>
+    </summary>
+    <title>白帝宫</title>
+    <updated>2013-02-16T07:29:18.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Novel" scheme="https://dongxuan.github.io/categories/Novel/"/>
+    <id>https://dongxuan.github.io/archives/103/</id>
+    <link href="https://dongxuan.github.io/archives/103/"/>
+    <published>2013-02-16T07:21:34.000Z</published>
+    <summary>
+      <![CDATA[<div id="previewPanel">
+<div id="preview">
+
+<p>小王子的眼睛里布满了血丝,他很疲倦很疲倦,也很伤心很伤心,一副无精打采的样子, 他的围巾如同耳朵一样耷拉下来，这次他来到的是一个很小的星球,这个星球上只有 1个聪明人.</p>
+<p>“你好~”聪明人主动问好. “你好.”小王子用沙哑的声音回答道,他的脸庞如同被毒蛇咬过一样苍白. 实际上,小王子注意到,聪明人是很忙的,他的桌子前摆满了厚厚的书籍,他正如饥似渴的 阅读着,本来不应该理会别人的.但是聪明人不知道是很善良,还是很有心机,放下手上 的活,来和小王子说话.]]>
+    </summary>
+    <title>54条短信才讲完的故事</title>
+    <updated>2013-02-16T07:21:34.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Novel" scheme="https://dongxuan.github.io/categories/Novel/"/>
+    <category term="凉宫春日的微笑[全卷完]" scheme="https://dongxuan.github.io/categories/Novel/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91-%E5%85%A8%E5%8D%B7%E5%AE%8C/"/>
+    <category term="凉宫春日的微笑" scheme="https://dongxuan.github.io/tags/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91/"/>
+    <id>https://dongxuan.github.io/archives/78/</id>
+    <link href="https://dongxuan.github.io/archives/78/"/>
+    <published>2013-02-16T06:45:08.000Z</published>
+    <summary>
+      <![CDATA[<p>当我满怀深情的一个回眸，摄像机镜头对准了天空。导演叫了声“咔”之后，我如同从十八层地狱爬到天堂的天使一样，长长的出了口气。正当我想晕一下倒在地上时，头已经被什么东西重重的砸了一下。</p>
+<p>“笨蛋，你这个表情放出去会让SOS团受辱的！”凉宫春日那个女人，提着他的单肩背]]>
+    </summary>
+    <title>【凉宫春日的微笑】 尾声II</title>
+    <updated>2013-02-16T06:45:08.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Novel" scheme="https://dongxuan.github.io/categories/Novel/"/>
+    <category term="凉宫春日的微笑[全卷完]" scheme="https://dongxuan.github.io/categories/Novel/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91-%E5%85%A8%E5%8D%B7%E5%AE%8C/"/>
+    <category term="凉宫春日的微笑" scheme="https://dongxuan.github.io/tags/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91/"/>
+    <id>https://dongxuan.github.io/archives/74/</id>
+    <link href="https://dongxuan.github.io/archives/74/"/>
+    <published>2013-02-16T06:43:43.000Z</published>
+    <summary>
+      <![CDATA[<h3 id="尾声I-SCENCE-1-0"><a href="#尾声I-SCENCE-1-0" class="headerlink" title="尾声I SCENCE 1.0"></a><a name="_Toc284537127"></a>尾声I SCENCE 1.0</]]>
+    </summary>
+    <title>【凉宫春日的微笑】 尾声I</title>
+    <updated>2013-02-16T06:43:43.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Novel" scheme="https://dongxuan.github.io/categories/Novel/"/>
+    <category term="凉宫春日的微笑[全卷完]" scheme="https://dongxuan.github.io/categories/Novel/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91-%E5%85%A8%E5%8D%B7%E5%AE%8C/"/>
+    <category term="凉宫春日的微笑" scheme="https://dongxuan.github.io/tags/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91/"/>
+    <id>https://dongxuan.github.io/archives/58/</id>
+    <link href="https://dongxuan.github.io/archives/58/"/>
+    <published>2013-02-16T06:40:44.000Z</published>
+    <summary>
+      <![CDATA[<p>一定是世界末日了。我讨厌下雨，天气还真是让人觉得压抑。曾经在地理课堂上听老师说过，南非的一只蝴蝶煽动一下翅膀，就会影响日本的天气。难道二月份南非的蝴蝶都很快乐，有必要这样玩命的跳舞吗？</p>
+<p>当我打开我家的大门时，第一个出现在我眼前的又是那个活力四射、冒着金光、刀枪不入、魔法全免疫、物攻全miss的女人。我尽量让自己的神情自然一点，不让她误认成是上门要饭的叫花子。</p>]]>
+    </summary>
+    <title>【凉宫春日的微笑】终章 平行的世界</title>
+    <updated>2013-02-16T06:40:44.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Novel" scheme="https://dongxuan.github.io/categories/Novel/"/>
+    <category term="凉宫春日的微笑[全卷完]" scheme="https://dongxuan.github.io/categories/Novel/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91-%E5%85%A8%E5%8D%B7%E5%AE%8C/"/>
+    <category term="凉宫春日的微笑" scheme="https://dongxuan.github.io/tags/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91/"/>
+    <id>https://dongxuan.github.io/archives/68/</id>
+    <link href="https://dongxuan.github.io/archives/68/"/>
+    <published>2013-02-16T06:37:06.000Z</published>
+    <summary>
+      <![CDATA[<p>乙女</p>
+<p>她，凉宫春日的三分之一</p>
+<wbr />
+
+<p>凉宫 ハルヒの造りしもの</p>
+<wbr />
+
+<p>邂逅，接触，愉悦，非抗拒</p>
+<wbr />
+
+<p>Kiss</p>]]>
+    </summary>
+    <title>【凉宫春日的微笑】分裂的真相</title>
+    <updated>2013-02-16T06:37:06.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Novel" scheme="https://dongxuan.github.io/categories/Novel/"/>
+    <category term="凉宫春日的微笑[全卷完]" scheme="https://dongxuan.github.io/categories/Novel/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91-%E5%85%A8%E5%8D%B7%E5%AE%8C/"/>
+    <category term="凉宫春日的微笑" scheme="https://dongxuan.github.io/tags/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91/"/>
+    <id>https://dongxuan.github.io/archives/64/</id>
+    <link href="https://dongxuan.github.io/archives/64/"/>
+    <published>2013-02-16T06:34:15.000Z</published>
+    <summary>
+      <![CDATA[<p><wbr /> <wbr /> <wbr /> <wbr /> <wbr /> <wbr /> <wbr /> <wbr /> <wbr /> <wbr /> <wbr /> <wbr /> <wbr /> <wbr /> <wbr /><strong>凉宫春日的分裂计划（机密）</strong></p>
+<p> <wbr /></p>
+<p>（未开启前属绝对机密，非相关人士阅读不可）</p>
+<wbr />
+
+<p>凉宫春日的分裂计划草案*极度机密</p>
+<wbr />
+
+<p>“机关”致力于“凉宫春日”特殊体的研究已达三年之久。目标生理、心理构造与常人并无相异之处。三年前产生的巨大信息爆炸仍然无法用现有理论知识来解释。</p>
+<wbr />
+
+<p>但根据坂口博士最近提出的研究报告指出，三年前的悲剧很可能与“融合”事件相关。(具体参见“机密文档07-24MSA《假想之敌》”)</p>
+<wbr />
+
+<p>“融合”是自然界基本规律之一，与之相对的便是“分裂”。宇宙时时刻刻都处于“融合”与“分裂”之中。分子分裂重组，不同原子之间融合成新的分子，同时释放或吸收能量，这是再普遍不过的真理了。]]>
+    </summary>
+    <title>【凉宫春日的微笑】凉宫春日的分裂计划（机密）</title>
+    <updated>2013-02-16T06:34:15.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Novel" scheme="https://dongxuan.github.io/categories/Novel/"/>
+    <category term="凉宫春日的微笑[全卷完]" scheme="https://dongxuan.github.io/categories/Novel/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91-%E5%85%A8%E5%8D%B7%E5%AE%8C/"/>
+    <category term="凉宫春日的微笑" scheme="https://dongxuan.github.io/tags/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91/"/>
+    <id>https://dongxuan.github.io/archives/62/</id>
+    <link href="https://dongxuan.github.io/archives/62/"/>
+    <published>2013-02-16T06:32:29.000Z</published>
+    <summary>
+      <![CDATA[<p><wbr /> <wbr /> <wbr /> <wbr /> <wbr /> <wbr /> <wbr /> <strong>苍之少女</strong></p>
+<p> <wbr /> 我的头好疼，好疼。</p>
+<wbr />
+
+<p><wbr /> 我从睡梦中惊醒，发现自己全身都是汗，喉咙里一阵搔痒。我忍不住捂着嘴咳嗽了一声，好像连肺都要咳出来了。</p>
+<wbr />
+
+<p><wbr /> 是血。我的手上全是殷红色的血。我忽然好害怕好害怕，蜷缩在角落，将火热的脸颊贴在冰冷的墙上。<br><wbr /> 这已经是第五次了。</p>]]>
+    </summary>
+    <title>【凉宫春日的微笑】苍之少女</title>
+    <updated>2013-02-16T06:32:29.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Novel" scheme="https://dongxuan.github.io/categories/Novel/"/>
+    <category term="凉宫春日的微笑[全卷完]" scheme="https://dongxuan.github.io/categories/Novel/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91-%E5%85%A8%E5%8D%B7%E5%AE%8C/"/>
+    <category term="凉宫春日的微笑" scheme="https://dongxuan.github.io/tags/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91/"/>
+    <id>https://dongxuan.github.io/archives/59/</id>
+    <link href="https://dongxuan.github.io/archives/59/"/>
+    <published>2013-02-16T06:30:01.000Z</published>
+    <summary>
+      <![CDATA[<div style="text-align: center;"> <wbr /> <wbr /> <wbr /> <wbr /> <wbr /> <wbr /> <wbr /> <wbr /> <wbr /> <wbr /> <wbr /> <wbr /> <wbr /> <wbr /> <wbr /> <wbr /><strong>长门有希的梦</strong></div>
+<div></div>
+<div>以下这些，取自与谷川流《愤慨》的原文，被我改动了一些。作为微笑的支线来补完一下主剧情。<wbr /></div>
+<div> <wbr /></div>
+
+<p>遇到一个像是幽灵的女孩已经是××××之前的事了。</p>
+<p> <wbr /> 当我问她名字的时候，她回答道：“我没有名字。”</p>
+<p>“ 我们都是一样的，你和我一样，完全一样。你不也没有名字吗？”</p>
+<p>说着她便以那种毫无表情的目光看着我。</p>
+<p>是的，我也像是幽灵。作为能和如同幽灵一样的人说话的存在，那个存在自身也是幽灵。就像现在的我。]]>
+    </summary>
+    <title>【凉宫春日的微笑】长门有希的梦</title>
+    <updated>2013-02-16T06:30:01.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Novel" scheme="https://dongxuan.github.io/categories/Novel/"/>
+    <category term="凉宫春日的微笑[全卷完]" scheme="https://dongxuan.github.io/categories/Novel/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91-%E5%85%A8%E5%8D%B7%E5%AE%8C/"/>
+    <category term="凉宫春日的微笑" scheme="https://dongxuan.github.io/tags/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91/"/>
+    <id>https://dongxuan.github.io/archives/56/</id>
+    <link href="https://dongxuan.github.io/archives/56/"/>
+    <published>2013-02-16T06:27:07.000Z</published>
+    <summary>
+      <![CDATA[<p>我什么时候才能主动睁开眼来迎接新的一天？我真的不想离开我的床呀。昨天晚上一定进入了深度睡眠，连做梦都没力气做了。这几天发生了太多事，我的脑子里被强行塞进去了好多概念。什么“斥力场”呀，“核心”呀，“碎破之晶”呀，不知道的事情还真是多。我反复的思考着，越来越觉得四年前春日重构世界时，存在了很多隐情，像“六样分离物”还有其他不为人知的机密。算了，算了，人家外星人都想不通的问题，我还探索着什么？我为什么老是为春日那个女人的破事烦恼？</p>]]>
+    </summary>
+    <title>【凉宫春日的微笑】第四章</title>
+    <updated>2013-02-16T06:27:07.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Novel" scheme="https://dongxuan.github.io/categories/Novel/"/>
+    <category term="凉宫春日的微笑[全卷完]" scheme="https://dongxuan.github.io/categories/Novel/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91-%E5%85%A8%E5%8D%B7%E5%AE%8C/"/>
+    <category term="凉宫春日的微笑" scheme="https://dongxuan.github.io/tags/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91/"/>
+    <id>https://dongxuan.github.io/archives/54/</id>
+    <link href="https://dongxuan.github.io/archives/54/"/>
+    <published>2013-02-16T06:25:10.000Z</published>
+    <summary>
+      <![CDATA[<p>好黑的世界呀。我从未感到过如此的疲倦，简直要比春日那次暴走，让时间无限循环，一共去了一万五千多次盂兰盆会(注：日本盂兰盆会类似我国的中元普渡．举行的日期和活动是因地制宜，但多是在八月十五日前后举行盛会。)还要累。我不想起来，不想起来。今天不管老妹怎么吵，春日怎么call，我也绝对不离开我那温暖的床。为什么这个床如此的硬？睡起来这么不舒服？我翻了个身，好像又将被子蹬到床下去了。昨天晚上我做了一个梦，梦的内容就是我在睡觉，弗洛伊德(注：Sigmund Freud，1856年一1939年，奥地利精神分析学家。精神分析学的创始人，著作&lt;梦的解析&gt;、&lt;精神分析引论&gt;等。提出“潜意识”、“自我”、“本我”、“超我”、“伊底帕斯情结”，黑欲(Libido)等概念。弗洛伊德认为梦可以使睡者的内心渴望满足；另一个是睡者的求生机制，借着在梦中重新经历生命的创痛来保护自己。)先生认为梦是满足睡者内心渴望的，今天我终于信服了他的理论。嗯，我现在的状态因该是“醒来了”，可就是不想睁开眼睛。还好外界没有什么刺眼的阳光，也不至于使我产生去看一眼太阳那个没义气的家伙的兴趣。话又说回来，这几天发生的事情还真是多呀。来了个林原同学，就来了一大堆麻烦，她的麻烦程度简直跟春日有一拼了。组织，未来人，资讯统合思想体，为了各自的理由，大大出手，正在谋划一场复杂的游戏。我作为一个普通人，没有任何背景，却被卷入了这场争端之中。不过，这几天还算平静，没出什么变态的事。朝比奈学姐没有哭哭啼啼的给我说她回不去未来了，古泉也没有变成小红点让我和春日留在那个封闭区间里作亚当和夏娃。长门也没有受到病菌的感染。一切似乎都很正常。</p>]]>
+    </summary>
+    <title>【凉宫春日的微笑】第三章</title>
+    <updated>2013-02-16T06:25:10.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Novel" scheme="https://dongxuan.github.io/categories/Novel/"/>
+    <category term="凉宫春日的微笑[全卷完]" scheme="https://dongxuan.github.io/categories/Novel/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91-%E5%85%A8%E5%8D%B7%E5%AE%8C/"/>
+    <category term="凉宫春日的微笑" scheme="https://dongxuan.github.io/tags/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91/"/>
+    <id>https://dongxuan.github.io/archives/51/</id>
+    <link href="https://dongxuan.github.io/archives/51/"/>
+    <published>2013-02-16T06:21:50.000Z</published>
+    <summary>
+      <![CDATA[<p><strong>第二章</strong></p>
+<p>我有时在想，春日究竟是我的噩梦还是幸运星？如果没有她，我一定会很安静的渡过高中三年。“阿虚”这个名字也只有谷口和国木田他们几个人知道。不用每个下午都被拉到sos团总部浪费时间，也不用每天如上厕所一般必须地敲开活动室的门。不用如苦工一般总给春日搬东西，也不用老花那么多钱请各位大神们吃大餐。不用担心封闭区间产生世界毁灭，也不用总面对着古泉那虚伪的笑容。不用每个周末也陪春日疯，更不用和朝苍见面时后悔没办保险。不过话又说回来，没有她我就无法如此的接近朝比奈学姐，每天都能幸福的品尝着学姐泡的茶。没有她我也不会找到不去学那些物理了，化学等科目的理由，因为我见过了超自然力。没有她，我也就无法消磨如此 无聊的时间了。没有她，我也就不会被林原同学约到教室里见面，吃到那么好吃的糕点。春日是我高中的所有经历。吃饭，春日，睡觉，春日，散步，春日。这个女人已经如空气一般充斥了我的所生<br>活空间。]]>
+    </summary>
+    <title>【凉宫春日的微笑】第二章</title>
+    <updated>2013-02-16T06:21:50.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Novel" scheme="https://dongxuan.github.io/categories/Novel/"/>
+    <category term="凉宫春日的微笑[全卷完]" scheme="https://dongxuan.github.io/categories/Novel/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91-%E5%85%A8%E5%8D%B7%E5%AE%8C/"/>
+    <category term="凉宫春日的微笑" scheme="https://dongxuan.github.io/tags/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91/"/>
+    <id>https://dongxuan.github.io/archives/45/</id>
+    <link href="https://dongxuan.github.io/archives/45/"/>
+    <published>2013-02-16T06:15:16.000Z</published>
+    <summary>
+      <![CDATA[<p>这个世界还真是神秘，充满了想像。我，一个平平凡凡的人，在一个平平凡凡的早上，一顿胡思乱想，居然有东西实现了！话又说回来，人家春日是有这种功能的。她只要一忧郁，一觉得无聊，这世界就完蛋了。所以，她周围的人，外星人啦，未来人啦，超能力者，全都迎和着她来。只要春日希望，大部分事都能成真。可惜她现在不知道自己有这种能力。可是，什么时候这种能力也传染到了我的身上？</p>]]>
+    </summary>
+    <title>【凉宫春日的微笑】第一章</title>
+    <updated>2013-02-16T06:15:16.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Novel" scheme="https://dongxuan.github.io/categories/Novel/"/>
+    <category term="凉宫春日的微笑[全卷完]" scheme="https://dongxuan.github.io/categories/Novel/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91-%E5%85%A8%E5%8D%B7%E5%AE%8C/"/>
+    <category term="凉宫春日的微笑" scheme="https://dongxuan.github.io/tags/%E5%87%89%E5%AE%AB%E6%98%A5%E6%97%A5%E7%9A%84%E5%BE%AE%E7%AC%91/"/>
+    <id>https://dongxuan.github.io/archives/41/</id>
+    <link href="https://dongxuan.github.io/archives/41/"/>
+    <published>2013-02-16T06:13:29.000Z</published>
+    <summary>
+      <![CDATA[<p>各位，我的高中生活彻底的被一个叫凉宫春日的女人给毁了。我原本是一个极其普通，极其平凡的人，不是外星人造出的机器，不是穿梭于时空的未来人，也不是拥有特异功能的超能力者，更不是心情一不好，一觉得这个世界无聊，便造出封闭区间的“神”。像我这种人,日本多不胜数,全世界更是到处都有。我原本想平平凡凡地过完高中生活,心情好的时候学习一下,心情不好时邀谷口和国木田他们去校外放松一下,最好三年内能找到一个好女生(像朝比奈学姐那样的),星期天和她在公园里散步,过着平凡正常而又幸福的生活。可是,各位,不知是谁写的剧本,将我拉到了凉宫春日这个女人的身边,加入什么sos社,遇到了一批外星人,未来人以及超能力者,还差点被外星人的属下用刀刺死。文化祭拍什么电影,去什么孤岛,讨论什么七夕议题,挖什么宝藏。太乱了,太乱了,这完全不是正常人的生活。如果我当初没有和凉宫搭讪,没有让她想起创立什么sos团,那该多好呀?等等,等等,到底是谁写的剧本?</p>]]>
+    </summary>
+    <title>【凉宫春日的微笑】序曲</title>
+    <updated>2013-02-16T06:13:29.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>xuan</name>
+    </author>
+    <category term="Linux and Windows" scheme="https://dongxuan.github.io/categories/Linux-and-Windows/"/>
+    <category term="Linux" scheme="https://dongxuan.github.io/tags/Linux/"/>
+    <category term="MBR" scheme="https://dongxuan.github.io/tags/MBR/"/>
+    <category term="VFS" scheme="https://dongxuan.github.io/tags/VFS/"/>
+    <category term="分区表" scheme="https://dongxuan.github.io/tags/%E5%88%86%E5%8C%BA%E8%A1%A8/"/>
+    <category term="文件系统" scheme="https://dongxuan.github.io/tags/%E6%96%87%E4%BB%B6%E7%B3%BB%E7%BB%9F/"/>
+    <id>https://dongxuan.github.io/archives/28/</id>
+    <link href="https://dongxuan.github.io/archives/28/"/>
+    <published>2013-02-16T01:28:27.000Z</published>
+    <summary>
+      <![CDATA[<p>&nbsp;</p>
+<p>前言：最近一直在研究linux vfs，原本打算写一点心得就行了，我超级懒，结果没想到越写越多。计划一共写5篇：</p>
+<ul>
+<li>磁盘相关概念以及知识。</li>
+<li>FAT文件系统以及EXT2文件系统的概要分析。</li>
+<li>VFS相关概念以及流程分析.</li>
+<li>以EXT2和FAT32为例，分析具体文件系统在VFS中的实现。</li>
+<li>使用VFS接口自己实现一个简单的文件系统。<br>希望不是坑。。。。另外本文中的一些图片来自于互联网，另一些是我自己画的，本来想给出原图的引用，但后来发现同一张图出现在各种地方，原作者是谁已经找不到了，只能写“图片来自于互联网”。另外，文章只是我自己个人的理解，可能会有一些错误。</li>
+</ul>
+<h3 id="磁盘相关概念以及知识（目录表）"><a href="#磁盘相关概念以及知识（目录表）" class="headerlink" title="磁盘相关概念以及知识（目录表）"></a>磁盘相关概念以及知识（目录表）</h3><ul>
+<li>硬盘的物理结构<ul>
+<li>硬盘的数据接口</li>
+<li>硬盘的电源接口</li>
+<li>磁头以及机械臂</li>
+<li>盘片<ul>
+<li>磁道</li>
+<li>柱面</li>
+<li>物理扇区</li>
+</ul>
+</li>
+<li>电器组件</li>
+</ul>
+</li>
+<li>硬盘的逻辑结构<ul>
+<li>逻辑扇区</li>
+<li>硬盘的寻址的三种模式<ul>
+<li>Normal模式</li>
+<li>Large 模式</li>
+<li>LBA 模式</li>
+</ul>
+</li>
+<li>格式化<ul>
+<li>低级格式化</li>
+<li>高级格式化</li>
+</ul>
+</li>
+<li>分区<ul>
+<li>主分区</li>
+<li>扩展分区</li>
+<li>逻辑分区</li>
+<li>Linux 下的主分区和扩展分区</li>
+<li>Windows 下的主分区和扩展分区</li>
+</ul>
+</li>
+<li>MBR 与 GPT<ul>
+<li>MBR 详细介绍</li>
+<li>GPT 概要介绍</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>]]>
+    </summary>
+    <title>Linux virtual filesystem switch I 磁盘相关概念以及知识</title>
+    <updated>2013-02-16T01:28:27.000Z</updated>
+  </entry>
+</feed>

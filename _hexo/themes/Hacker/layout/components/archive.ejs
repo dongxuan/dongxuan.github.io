@@ -1,0 +1,55 @@
+<%
+var title = '';
+if (page.category) title = page.category;
+if (page.tag) title = page.tag;
+if (page.archive){
+  if (page.year) title = page.year + (page.month ? '/' + page.month : '');
+  else title = __('archive_a');
+}
+%>
+
+<article>
+
+  <h2 class="article-title <% if (page.tag){ %> tag<% } else if (page.category){ %> category<% } %>"><%= title %></h2>
+
+  <% if (page.archive) { %>
+    <nav class="article-top-meta" aria-label="按日期浏览">
+      <% if (page.year) { %><a href="/archives/">全部</a><% } %>
+      <% if (page.month) { %>
+        · <a href="/archives/<%= page.year %>/"><%= page.year %> 年</a>
+      <% } else {
+        const periods = new Set();
+        site.posts.sort('date', -1).each(post => {
+          if (!page.year || post.date.year() === Number(page.year)) {
+            periods.add(post.date.format(page.year ? 'YYYY/MM' : 'YYYY'));
+          }
+        });
+        Array.from(periods).forEach((key, i) => { %>
+          <%= i || page.year ? '· ' : '' %><a href="/archives/<%= key %>/"><%= page.year ? Number(key.slice(-2)) + ' 月' : key + ' 年' %></a>
+        <% });
+      } %>
+    </nav>
+  <% } %>
+  <div class="archive">
+    <% page.posts.each(function(item){ %>
+      <div class="<%= item.layout %> archive">
+        <div class="archive-post">
+          <time datetime="<%= item.date.toDate().toISOString() %>">
+            <a href="<%- url_for(item.path.replace(/index[.]html$/, "")) %>"><%= item.date.format(config.date_format) %></a>
+          </time>
+          <% if (item.link){ %>
+            <% if (item.title){ %>
+            <h3 class="archive-title"><a href="<%- item.link %>" target="_blank"><span><%= item.title %></span></a></h3>
+            <% } else { %>
+            <h3 class="archive-title"><a href="<%- item.link %>" target="_blank"><span><%= item.link %></span></a></h3>
+            <% } %>
+          <% } else { %>
+            <h3 class="archive-title"><a href="<%- url_for(item.path.replace(/index[.]html$/, "")) %>"><span><%= item.title %></span></a></h3>
+          <% } %>
+        </div>
+      </div>
+    <% }); %>
+    <%- partial('pagination') %>
+  </div>
+
+</article>
